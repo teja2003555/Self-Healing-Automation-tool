@@ -1,0 +1,11 @@
+[Unit]
+Description=Run Self-Healing Automation Script Every Minute
+
+[Timer]
+OnBootSec=1min
+OnUnitActiveSec=60s
+Unit=selfheal.service
+
+[Install]
+WantedBy=timers.target
+

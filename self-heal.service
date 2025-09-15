@@ -1,0 +1,8 @@
+[Unit]
+Description=Self-Healing Automation Script
+
+[Service]
+Type=oneshot
+Execstart=/usr/local/bin/selfheal.sh
+
+
